@@ -4,7 +4,7 @@
 
 # GTA 6 PC Release — Game Enhancer for Windows 🎮
 
-![]()
+![](pic.jpg)
 
 ### 📦 Install Button
 
